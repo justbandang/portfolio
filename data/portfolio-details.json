@@ -1,0 +1,467 @@
+{
+  "relatedCatalog": [
+    {
+      "slug": "whee-pos",
+      "title": "Whee Smart Dashboard & POS",
+      "category": "UI/UX Design for Website and Apps",
+      "thumb": "images/portfolio/4/wheePOS.png",
+      "fullImage": "images/portfolio/full/1.png",
+      "url": "portfolio-whee-pos.html"
+    },
+    {
+      "slug": "obalay",
+      "title": "Obalay",
+      "category": "UI/UX Design and Wordpress",
+      "thumb": "images/portfolio/4/2.jpg",
+      "fullImage": "images/portfolio/full/2.jpg",
+      "url": "index.html#portfolio"
+    },
+    {
+      "slug": "ivonna",
+      "title": "Ivonna",
+      "category": "UI/UX Design and UX Engineer for Website",
+      "thumb": "images/portfolio/4/3.jpg",
+      "fullImage": "images/portfolio/full/3.jpg",
+      "url": "index.html#portfolio"
+    },
+    {
+      "slug": "whee-company-profile",
+      "title": "Whee Company Profile",
+      "category": "UI/UX Design and UX Engineer for Website",
+      "thumb": "images/portfolio/4/4.jpg",
+      "fullImage": "images/portfolio/full/4.jpg",
+      "url": "portfolio-whee-company-profile.html"
+    },
+    {
+      "slug": "istyle",
+      "title": "iStyle",
+      "category": "UI/UX Design and UX Engineer for Mobile Web & Apps",
+      "thumb": "images/portfolio/4/5.jpg",
+      "fullImage": "images/portfolio/full/5.jpg",
+      "url": "index.html#portfolio"
+    }
+  ],
+  "projects": {
+    "whee-pos": {
+      "slug": "whee-pos",
+      "documentTitle": "Whee Smart Dashboard & POS | Tommy Bandang Portfolio",
+      "pageTitle": "Whee Smart Dashboard & POS",
+      "pageSubtitle": "",
+      "navigation": {
+        "prevUrl": "portfolio-whee-company-profile.html",
+        "prevTitle": "Previous: Whee Company Profile",
+        "allUrl": "index.html#portfolio",
+        "nextUrl": "portfolio-whee-company-profile.html",
+        "nextTitle": "Next: Whee Company Profile"
+      },
+      "hero": {
+        "src": "images/portfolio/full/1.png",
+        "lightboxSrc": "images/portfolio/full/1.png",
+        "alt": "Whee Smart Dashboard & POS Mobile App Screens",
+        "caption": "Whee Smart Dashboard & POS — Building a Point-of-Sale System from Scratch for MSMEs"
+      },
+      "projectInfo": {
+        "heading": "Project Info:",
+        "paragraphs": [
+          "Many Indonesian MSMEs still rely on manual bookkeeping and conventional registers — causing slow queues and inaccurate records. Whee was built from scratch to help merchants digitize sales effortlessly with minimal technical knowledge.",
+          "As <strong>Head of UI/UX Designer &amp; Engineer</strong>, I led end-to-end product design across user research, wireframing, prototyping, high-fidelity UI, and usability testing."
+        ],
+        "meta": [
+          {
+            "icon": "icon-user",
+            "label": "My Role:",
+            "value": "Head of UI/UX Designer & Engineer"
+          },
+          {
+            "icon": "icon-calendar3",
+            "label": "Timeline:",
+            "value": "2 Years (1 Yr Ahead of Schedule)"
+          },
+          {
+            "icon": "icon-lightbulb",
+            "label": "Skills:",
+            "value": "UI/UX Design / Research / Prototyping"
+          },
+          {
+            "icon": "icon-link",
+            "label": "Platform:",
+            "value": "Web Dashboard & Mobile POS",
+            "href": "#case-study-details"
+          }
+        ]
+      },
+      "outcomeImpact": {
+        "heading": "Outcome & Impact:",
+        "lead": "By designing for operational clarity and building a consistent, reusable component system, Whee POS shipped a full year ahead of its original three-year schedule — helping thousands of MSMEs digitize and scale their daily store operations.",
+        "stats": [
+          {
+            "value": "18,000+",
+            "focus": "Active Users",
+            "description": "Active MSME users acquired within the first year of launch."
+          },
+          {
+            "value": "60%",
+            "focus": "Faster Onboarding",
+            "description": "Reduction in new cashier onboarding and operational training time."
+          },
+          {
+            "value": "+45%",
+            "focus": "Higher Accuracy",
+            "description": "Improvement in daily order recording and transaction accuracy."
+          },
+          {
+            "value": "2 Years",
+            "focus": "Ahead of Schedule",
+            "description": "Released 1 full year ahead of the planned 3-year product roadmap."
+          }
+        ]
+      },
+      "caseStudy": {
+        "heading": "Case Study — Problem, Solution & Result:",
+        "lead": "Every core screen across the owner dashboard and frontline mobile cashier workflow was designed to solve specific merchant pain points observed in daily store operations.",
+        "items": [
+          {
+            "id": "feature-dashboard",
+            "kicker": "01 • Analytics & Monitoring",
+            "title": "Home Dashboard (Web & Mobile)",
+            "layout": "dual",
+            "problem": "Business owners lacked real-time access to monitor daily sales targets and product performance while away from the register.",
+            "solution": "Designed an intuitive visual dashboard featuring:",
+            "solutionBullets": [
+              "Sales progress ring & bar tracking achievement vs. target",
+              "Quick metrics (transactions, items sold, average order value)",
+              "Revenue breakdown donut chart by category",
+              "Top-selling products leaderboard"
+            ],
+            "result": "Owners immediately understand store performance and identify sales trends without needing data-analysis expertise.",
+            "webImage": {
+              "src": "images/portfolio/whee/dashboard-web.png",
+              "alt": "Whee Web Home Dashboard",
+              "title": "Home Dashboard — Web View",
+              "caption": "Web Dashboard — Store KPIs, revenue by category & recent orders"
+            },
+            "mobileImage": {
+              "src": "images/portfolio/whee/dashboard-mobile.png",
+              "alt": "Whee Mobile Home Dashboard",
+              "title": "Home Dashboard — Mobile App View",
+              "caption": "Mobile Dashboard — Real-time sales tracking on the go"
+            }
+          },
+          {
+            "id": "feature-transactions",
+            "kicker": "02 • Audit & Reconciliation",
+            "title": "Transactions History (Web & Mobile)",
+            "layout": "dual",
+            "problem": "Business owners needed a clear, reliable view of past transactions — including payment status and daily sales volume — for end-of-day settlement.",
+            "solution": "Created a filterable transaction log with daily summary trend charts and high-contrast status color coding:",
+            "statusTags": [
+              { "label": "Success", "tone": "green" },
+              { "label": "Waiting Payment", "tone": "yellow" },
+              { "label": "Canceled", "tone": "red" }
+            ],
+            "result": "Simplified end-of-day tracking and cash drawer reconciliation while cutting down manual record-keeping.",
+            "webImage": {
+              "src": "images/portfolio/whee/transactions-web.png",
+              "alt": "Whee Web Transactions History",
+              "title": "Transactions History — Web View",
+              "caption": "Web Sales Transactions — Daily trend curves, filters & report export"
+            },
+            "mobileImage": {
+              "src": "images/portfolio/whee/transactions-mobile.png",
+              "alt": "Whee Mobile Transactions History",
+              "title": "Transactions History — Mobile App View",
+              "caption": "Mobile Transaction Cards — Color-coded order headers for rapid scanning"
+            }
+          },
+          {
+            "id": "feature-cashier",
+            "kicker": "03 • Mobile POS Checkout",
+            "title": "Cashier Screen",
+            "layout": "split",
+            "problem": "Cashiers often took too long to locate items during rush hours because existing POS screens felt cluttered and confusing.",
+            "solution": "Built a clean, card-based product catalog optimized for rapid item selection:",
+            "solutionBullets": [
+              "Product thumbnails with clear, legible pricing",
+              "Category filter tabs (<em>All, Main, Side, Dessert, Beverage</em>)",
+              "Live quantity badges and a floating <strong>&ldquo;View Order&rdquo;</strong> summary button"
+            ],
+            "result": "Order creation time dropped significantly, with cashiers reporting faster navigation and fewer input errors.",
+            "image": {
+              "src": "images/portfolio/whee/cashier-mobile.png",
+              "alt": "Whee Mobile Cashier Screen",
+              "title": "Cashier Screen — Card-Based Item Selection",
+              "caption": "Visual product cards with quick-add (+) and active item count badges"
+            }
+          },
+          {
+            "id": "feature-customization",
+            "kicker": "04 • Item Modifiers",
+            "title": "Add Topping & Customization",
+            "layout": "split",
+            "problem": "Small food businesses frequently sell menu items with variants and paid add-ons that rigid traditional POS registers fail to support.",
+            "solution": "Designed a modular add-on screen supporting required variants and optional toppings:",
+            "solutionBullets": [
+              "Single-choice radio selection for the main product variant",
+              "Multi-select checkboxes for paid add-on toppings",
+              "Quantity stepper, custom customer note field, and live subtotal"
+            ],
+            "result": "Increased menu flexibility — enabling merchants to upsell add-ons effortlessly and handle customized orders accurately.",
+            "image": {
+              "src": "images/portfolio/whee/customization-mobile.png",
+              "alt": "Whee Add Topping and Customization Screen",
+              "title": "Add Topping & Customization Screen",
+              "caption": "Modular variant, topping, and special request drawer"
+            }
+          },
+          {
+            "id": "feature-review",
+            "kicker": "05 • Pre-Checkout Verification",
+            "title": "Review Order",
+            "layout": "split",
+            "problem": "Before checkout, cashiers need a clear order summary to verify with the customer, yet overcrowded interfaces often caused confusion.",
+            "solution": "Developed a clean, scrollable order summary equipped with:",
+            "solutionBullets": [
+              "Editable line items and inline +/- quantity controls",
+              "Automatic tax (<em>PPN 11%</em>) and discount calculation",
+              "Structured fields for <strong>Customer Name</strong>, <strong>Order Type</strong> (<em>Dine In / Takeaway</em>), and <strong>Table Number</strong>"
+            ],
+            "result": "Cashiers verify order details in seconds before charging, significantly reducing kitchen errors and re-orders.",
+            "image": {
+              "src": "images/portfolio/whee/review-order-mobile.png",
+              "alt": "Whee Mobile Review Order Screen",
+              "title": "Review Order Screen",
+              "caption": "Scrollable order summary with automated tax and dine-in details"
+            }
+          },
+          {
+            "id": "feature-payment",
+            "kicker": "06 • Multi-Channel Checkout",
+            "title": "Payment Screen",
+            "layout": "split",
+            "problem": "Calculating cash change manually under queue pressure frequently led to arithmetic errors and slower checkout lines.",
+            "solution": "Engineered a dynamic payment screen that:",
+            "solutionBullets": [
+              "Displays the exact total amount due automatically",
+              "Supports multiple payment methods (<strong>Cash</strong>, <strong>Debit / Credit Card</strong>, <strong>QRIS</strong>)",
+              "Calculates <strong>Change Due</strong> automatically as cash received is entered"
+            ],
+            "result": "Shortened transaction times and eliminated manual change-calculation mistakes, improving the overall customer experience.",
+            "image": {
+              "src": "images/portfolio/whee/payment-mobile.png",
+              "alt": "Whee Mobile Payment Screen",
+              "title": "Dynamic Payment Screen",
+              "caption": "Multi-method checkout with automatic cash change calculation"
+            }
+          },
+          {
+            "id": "feature-thankyou",
+            "kicker": "07 • Order Completion",
+            "title": "Thank You Screen",
+            "layout": "split",
+            "problem": "Users needed clear confirmation that payment had succeeded before printing the receipt and moving to the next customer.",
+            "solution": "Created a dedicated <em>Thank You</em> screen displaying a concise transaction summary alongside an immediate <strong>&ldquo;Print Receipt&rdquo;</strong> button.",
+            "result": "Gave cashiers confidence at checkout, reduced post-payment confusion, and created a smoother transition between orders.",
+            "image": {
+              "src": "images/portfolio/whee/thank-you-mobile.png",
+              "alt": "Whee Mobile Thank You Screen",
+              "title": "Thank You & Print Receipt Screen",
+              "caption": "Payment confirmation state with one-tap thermal receipt printing"
+            }
+          }
+        ]
+      },
+      "keyTakeaways": {
+        "heading": "Key Takeaways:",
+        "items": [
+          {
+            "num": "01 / CLARITY",
+            "title": "Design for clarity, not decoration",
+            "description": "Strong visual hierarchy and simplicity are paramount when designing operational tools used continuously during busy store hours."
+          },
+          {
+            "num": "02 / EMPATHY",
+            "title": "Empathy drives adoption",
+            "description": "Understanding the real-world constraints of MSME owners and cashiers shaped practical design decisions that earned 18,000+ active users."
+          },
+          {
+            "num": "03 / SYSTEM",
+            "title": "System consistency = faster delivery",
+            "description": "Building reusable UI components accelerated both releases and iterations — compressing a 3-year roadmap into 2 years."
+          }
+        ]
+      }
+    },
+    "whee-company-profile": {
+      "slug": "whee-company-profile",
+      "documentTitle": "Whee — Company Profile & Product Landing Page | Tommy Bandang Portfolio",
+      "pageTitle": "Whee — Company Profile & Product Landing Page",
+      "pageSubtitle": "",
+      "navigation": {
+        "prevUrl": "portfolio-whee-pos.html",
+        "prevTitle": "Previous: Whee Smart Dashboard & POS",
+        "allUrl": "index.html#portfolio",
+        "nextUrl": "portfolio-whee-pos.html",
+        "nextTitle": "Next: Whee Smart Dashboard & POS"
+      },
+      "hero": {
+        "src": "images/portfolio/whee-company/hero-preview.jpg",
+        "lightboxSrc": "images/portfolio/full/4.jpg",
+        "alt": "Whee Company Profile & Product Landing Page Multi-Device Showcase",
+        "caption": "Whee — Official Company Profile & Acquisition Landing Page (PT Paus Skala Teknologi)"
+      },
+      "projectInfo": {
+        "heading": "Project Info:",
+        "paragraphs": [
+          "Designed the official company profile and acquisition landing page for Whee (PT Paus Skala Teknologi), introducing the <strong>wheePOS</strong> ecosystem to Indonesian MSMEs.",
+          "The page translates multi-platform POS capabilities into clear, benefit-driven storytelling with strong social proof and a frictionless freemium signup flow."
+        ],
+        "meta": [
+          {
+            "icon": "icon-user",
+            "label": "Role:",
+            "value": "Head of UI/UX Designer & Engineer"
+          },
+          {
+            "icon": "icon-briefcase",
+            "label": "Client:",
+            "value": "PT Paus Skala Teknologi (Whee)"
+          },
+          {
+            "icon": "icon-desktop",
+            "label": "Platform:",
+            "value": "Responsive Web (Landing Page)",
+            "href": "#full-visual-reference"
+          },
+          {
+            "icon": "icon-lightbulb",
+            "label": "Scope:",
+            "value": "Information Architecture, UI/UX Design, Conversion Flow"
+          }
+        ]
+      },
+      "outcomeImpact": {
+        "heading": "Outcome & Impact:",
+        "lead": "Structured as an acquisition-focused landing experience, the website bridged product education, peer credibility, and low-friction onboarding for non-technical MSME owners.",
+        "stats": [
+          {
+            "value": "15,000+",
+            "focus": "MSME Merchants Featured",
+            "description": "Social proof highlighted on the landing page, scaling to 18,000+ active users in Year 1."
+          },
+          {
+            "value": "Multi-Platform",
+            "focus": "Unified Showcase",
+            "description": "Desktop, tablet, and mobile POS experience communicated in one hero view."
+          },
+          {
+            "value": "6 Core Pillars",
+            "focus": "Scannable Value Props",
+            "description": "Simplified technical features into everyday business benefits."
+          },
+          {
+            "value": "Free Forever",
+            "focus": "Entry-Tier Funnel",
+            "description": "Clear freemium positioning to lower adoption friction for MSMEs."
+          }
+        ]
+      },
+      "caseStudy": {
+        "heading": "Case Study — Problem, Solution & Result:",
+        "lead": "Each section of the landing page guides prospective merchants from instant product comprehension to social validation and friction-free signup.",
+        "items": [
+          {
+            "id": "section-hero",
+            "kicker": "01 • Above-the-Fold Acquisition",
+            "title": "Hero Section & Multi-Device Showcase",
+            "layout": "wide",
+            "problem": "Prospective MSME owners needed to immediately understand what Whee does and verify that it runs smoothly on the devices they already own (desktop, tablet, or smartphone).",
+            "solution": "Designed a bold diagonal hero layout featuring a unified multi-device mockup, paired with high-contrast dual CTAs (<em>Daftar Sekarang</em> &amp; <em>Tonton Video Kami</em>) and a direct Google Play download badge.",
+            "result": "Communicates cross-platform flexibility within seconds and provides immediate action paths for both ready-to-register users and visitors seeking a quick product overview.",
+            "image": {
+              "src": "images/portfolio/whee-company/section-1-hero.png",
+              "alt": "Whee Landing Page Hero Section & Multi-Device Showcase",
+              "title": "1. Hero Section & Multi-Device Showcase",
+              "caption": "Diagonal brand hero combining desktop, tablet, and mobile POS mockups with dual conversion CTAs"
+            }
+          },
+          {
+            "id": "section-product-showcase",
+            "kicker": "02 • Visual Feature Exploration",
+            "title": "Interactive Product Showcase (wheePOS)",
+            "layout": "wide",
+            "problem": "Explaining POS capabilities through dense paragraphs overwhelms non-technical business owners and increases bounce rates.",
+            "solution": "Built a clean mobile preview section with interactive carousel controls to spotlight core <strong>wheePOS</strong> features (such as the real-time Dashboard) alongside concise copy and a <em>Pelajari Lebih Lanjut</em> CTA.",
+            "result": "Makes product exploration lightweight and visual, helping visitors grasp the app's simplicity before committing to download.",
+            "image": {
+              "src": "images/portfolio/whee-company/section-2-showcase.png",
+              "alt": "Whee Interactive Mobile Product Showcase Section",
+              "title": "2. Interactive Product Showcase (wheePOS)",
+              "caption": "Interactive mobile app carousel highlighting real-time Dashboard and core wheePOS modules"
+            }
+          },
+          {
+            "id": "section-value-social-proof",
+            "kicker": "03 • Credibility & Peer Validation",
+            "title": "Value Propositions & Social Proof",
+            "layout": "wide",
+            "problem": "Many MSMEs hesitate to transition from manual bookkeeping to a digital POS due to perceived complexity and lack of trust.",
+            "solution": "Summarized 6 core advantages (<em>Multi Platform, User Friendly, Fitur Lengkap, Proactive Customer Service, Berbasis Cloud, Diciptakan untuk UMKM</em>) with scannable iconography, followed by authentic merchant testimonials and partner logos from 15,000+ businesses.",
+            "result": "Builds immediate credibility and addresses common adoption barriers through relatable peer validation.",
+            "image": {
+              "src": "images/portfolio/whee-company/section-3-value-social.png",
+              "alt": "Whee 6 Core Value Pillars, Merchant Testimonials, and Partner Logos",
+              "title": "3. Value Propositions & Social Proof",
+              "caption": "6 core benefit pillars paired with real MSME owner testimonials and recognizable merchant brand logos"
+            }
+          },
+          {
+            "id": "section-support-conversion",
+            "kicker": "04 • Lead Capture & Freemium Funnel",
+            "title": "Support Touchpoints & Bottom Conversion Banner",
+            "layout": "wide",
+            "problem": "Visitors who still have doubts after scrolling often exit without taking action if no clear support or low-risk next step is presented.",
+            "solution": "Added a dedicated <em>&ldquo;Memiliki Pertanyaan?&rdquo;</em> section linking to direct support (<em>Hubungi Kami</em>) and educational resources (<em>Kunjungi Blog</em>), closed by a high-contrast conversion banner emphasizing <em>&ldquo;Gratis seumur hidup&rdquo;</em> and a primary <em>&ldquo;Daftar Sekarang&rdquo;</em> button.",
+            "result": "Captures hesitant leads through accessible support channels while maximizing free-tier registrations.",
+            "image": {
+              "src": "images/portfolio/whee-company/section-4-support-cta.png",
+              "alt": "Whee Support Touchpoints and Bottom Free-Forever Conversion Banner",
+              "title": "4. Support Touchpoints & Bottom Conversion Banner",
+              "caption": "Direct support & blog touchpoints leading into the high-contrast free-forever signup banner"
+            }
+          }
+        ]
+      },
+      "keyTakeaways": {
+        "heading": "Key Takeaways:",
+        "items": [
+          {
+            "num": "01 / CLARITY",
+            "title": "Clarity Over Complexity",
+            "description": "Translating technical POS and cloud capabilities into everyday business benefits helps non-technical MSMEs make decisions faster."
+          },
+          {
+            "num": "02 / TRUST",
+            "title": "Trust Drives Acquisition",
+            "description": "Pairing real merchant testimonials with recognizable business logos significantly lowers the psychological barrier to adopting a new business tool."
+          },
+          {
+            "num": "03 / BRAND BRIDGE",
+            "title": "Seamless Brand-to-Product Bridge",
+            "description": "Aligning the landing page's visual language (blue brand palette and clean UI previews) with the actual wheePOS app creates a consistent transition from marketing to onboarding."
+          }
+        ]
+      },
+      "visualReference": {
+        "id": "full-visual-reference",
+        "heading": "Full Landing Page Visual Reference:",
+        "lead": "Complete end-to-end visual composition of the official Whee Company Profile & Product Landing Page (PT Paus Skala Teknologi).",
+        "image": {
+          "src": "images/portfolio/whee-company/landing-page-full.png",
+          "alt": "Full-page design of the Whee Company Profile & Product Landing Page",
+          "title": "Full Landing Page Design — Whee (PT Paus Skala Teknologi)",
+          "caption": "Full-page design of the Whee Company Profile & Product Landing Page (PT Paus Skala Teknologi). Click image to view full resolution."
+        }
+      }
+    }
+  }
+}

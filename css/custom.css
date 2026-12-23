@@ -161,16 +161,25 @@ body {
 
 .pf-stat-value {
 	font-family: 'Poppins', sans-serif;
-	font-size: 1.85rem;
+	font-size: clamp(1.35rem, 1.85vw, 1.75rem);
 	font-weight: 700;
-	line-height: 1.15;
+	line-height: 1.2;
 	color: #333;
-	margin-bottom: 6px;
+	margin-bottom: 4px;
+}
+
+.pf-stat-focus {
+	display: block;
+	font-family: 'Poppins', sans-serif;
+	font-size: 0.78rem;
+	font-weight: 600;
+	color: #1ABC9C;
+	margin-bottom: 8px;
 }
 
 .pf-stat-label {
 	font-size: 0.85rem;
-	line-height: 1.5;
+	line-height: 1.55;
 	color: #666;
 	margin: 0;
 }
@@ -482,6 +491,89 @@ body {
 
 .pf-mobile-stage a:hover img {
 	transform: translateY(-3px);
+}
+
+/* Wide Web / Landing Page Section Showcase */
+.pf-wide-stage {
+	background-color: #EBF2FC;
+	border: 1px solid #DCE6F5;
+	padding: 28px;
+	text-align: center;
+}
+
+.pf-wide-stage a {
+	display: inline-block;
+	max-width: 860px;
+	width: 100%;
+}
+
+.pf-wide-stage img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+	box-shadow: 0 12px 30px rgba(25, 42, 78, 0.12);
+	transition: transform 0.25s ease;
+}
+
+.pf-wide-stage a:hover img {
+	transform: translateY(-3px);
+}
+
+/* Full Landing Page Visual Reference Showcase */
+.pf-fullpage-stage {
+	background-color: #EBF2FC;
+	border: 1px solid #DCE6F5;
+	padding: 36px 24px;
+	text-align: center;
+}
+
+.pf-browser-window {
+	max-width: 680px;
+	margin: 0 auto;
+	background-color: #FFF;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 16px 40px rgba(25, 42, 78, 0.14);
+	border: 1px solid #D5E0F2;
+}
+
+.pf-browser-bar {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 10px 14px;
+	background-color: #F4F6FA;
+	border-bottom: 1px solid #E5EAF2;
+}
+
+.pf-browser-dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background-color: #CBD5E1;
+}
+
+.pf-browser-dot:nth-child(1) { background-color: #F87171; }
+.pf-browser-dot:nth-child(2) { background-color: #FBBF24; }
+.pf-browser-dot:nth-child(3) { background-color: #34D399; }
+
+.pf-browser-title {
+	font-family: 'Poppins', sans-serif;
+	font-size: 0.72rem;
+	font-weight: 500;
+	color: #64748B;
+	margin-left: 8px;
+}
+
+.pf-browser-window a {
+	display: block;
+}
+
+.pf-browser-window img {
+	display: block;
+	width: 100%;
+	height: auto;
 }
 
 /* Key Takeaways 3-Column Grid */

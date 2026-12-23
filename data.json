@@ -5,7 +5,7 @@
         "imageAlt": "Whee Smart Dashboard & POS",
         "fullImageLink": "images/portfolio/full/1.png",
         "title": "Whee Smart Dashboard & POS",
-        "category": "Website, Apps",
+        "category": "UI/UX Design for Website and Apps",
         "categoryLink": "#"
     },
     {
@@ -14,7 +14,25 @@
         "imageAlt": "Obalay",
         "fullImageLink": "images/portfolio/full/2.jpg",
         "title": "Obalay",
-        "category": "Website",
+        "category": "UI/UX Design and Wordpress",
+        "categoryLink": "#"
+    },
+    {
+        "portfolioSingleLink": "portfolio-single-video.html",
+        "imageSrc": "images/portfolio/4/3.jpg",
+        "imageAlt": "Ivonna",
+        "fullImageLink": "images/portfolio/full/3.jpg",
+        "title": "Ivonna",
+        "category": "UI/UX Design and UX Engineer for Website",
+        "categoryLink": "#"
+    },
+    {
+        "portfolioSingleLink": "portfolio-whee-company-profile.html",
+        "imageSrc": "images/portfolio/4/4.jpg",
+        "imageAlt": "Whee Company Profile",
+        "fullImageLink": "images/portfolio/full/4.jpg",
+        "title": "Whee Company Profile",
+        "category": "UI/UX Design and UX Engineer for Website",
         "categoryLink": "#"
     }
 ]
