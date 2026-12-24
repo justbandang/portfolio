@@ -18,10 +18,102 @@ body {
 	overflow-x: hidden;
 }
 
+/* Hide mobile-only menu social row on desktop side-header */
+.mobile-menu-socials {
+	display: none;
+}
+
 @media (max-width: 991.98px) {
+	#header,
+	#header-wrap {
+		background-color: #FFF;
+		border-bottom: 1px solid #EEE;
+	}
+
+	#header-wrap > .container {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	#header .header-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: flex-start !important;
+		min-height: 68px;
+		padding-top: 10px;
+		padding-bottom: 10px;
+	}
+
+	/* 1. Burger menu trigger at the far left edge of mobile header */
+	#primary-menu-trigger {
+		order: 1;
+		width: 44px;
+		height: 44px;
+		line-height: 44px;
+		margin: 0;
+		justify-content: flex-start;
+		align-items: center;
+		font-size: 1.25rem;
+		color: #222;
+	}
+
+	/* 2. Precision-sized circular logo centered inside header without overlap */
+	#logo {
+		order: 2;
+		flex: 1 1 auto;
+		margin: 0;
+		padding-right: 44px;
+		height: 48px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	#logo a.standard-logo,
+	#logo a.retina-logo {
+		height: 48px;
+		align-items: center;
+	}
+
 	#logo img {
-		height: 54px !important;
-		width: auto;
+		height: 48px !important;
+		width: 48px !important;
+		max-height: 48px !important;
+		object-fit: contain;
+		margin: 0;
+	}
+
+	/* Hide standalone header-misc social icons from top mobile header bar */
+	#header .header-misc {
+		display: none !important;
+	}
+
+	/* 3. Dropdown primary menu + social links at bottom after main menu */
+	#header .primary-menu {
+		order: 3;
+		flex: 0 0 100%;
+		width: 100%;
+	}
+
+	#header .primary-menu .menu-container {
+		margin-top: 10px;
+		border-top: 1px solid #EEE;
+	}
+
+	.mobile-menu-socials {
+		display: block;
+		padding: 14px 4px 6px;
+	}
+
+	.mobile-socials-inner {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+	}
+
+	.mobile-socials-inner .social-icon {
+		margin: 0;
 	}
 }
 

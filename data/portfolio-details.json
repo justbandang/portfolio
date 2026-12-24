@@ -73,17 +73,17 @@
             "value": "Head of UI/UX Designer & Engineer"
           },
           {
-            "icon": "icon-calendar3",
-            "label": "Timeline:",
-            "value": "2 Years (1 Yr Ahead of Schedule)"
+            "icon": "icon-briefcase",
+            "label": "Client:",
+            "value": "PT Paus Skala Teknologi (Whee)"
           },
           {
             "icon": "icon-lightbulb",
-            "label": "Skills:",
-            "value": "UI/UX Design / Research / Prototyping"
+            "label": "Scope:",
+            "value": "User Research, Wireframing, Prototyping, UI/UX Design, Usability Testing"
           },
           {
-            "icon": "icon-link",
+            "icon": "icon-desktop",
             "label": "Platform:",
             "value": "Web Dashboard & Mobile POS",
             "href": "#case-study-details"
@@ -318,7 +318,7 @@
         "meta": [
           {
             "icon": "icon-user",
-            "label": "Role:",
+            "label": "My Role:",
             "value": "Head of UI/UX Designer & Engineer"
           },
           {
@@ -327,15 +327,15 @@
             "value": "PT Paus Skala Teknologi (Whee)"
           },
           {
+            "icon": "icon-lightbulb",
+            "label": "Scope:",
+            "value": "Information Architecture, UI/UX Design, Conversion Flow"
+          },
+          {
             "icon": "icon-desktop",
             "label": "Platform:",
             "value": "Responsive Web (Landing Page)",
             "href": "#full-visual-reference"
-          },
-          {
-            "icon": "icon-lightbulb",
-            "label": "Scope:",
-            "value": "Information Architecture, UI/UX Design, Conversion Flow"
           }
         ]
       },
