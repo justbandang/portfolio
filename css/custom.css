@@ -77,9 +77,6 @@ body {
 	}
 
 	#logo img {
-		height: 48px !important;
-		width: 48px !important;
-		max-height: 48px !important;
 		object-fit: contain;
 		margin: 0;
 	}
