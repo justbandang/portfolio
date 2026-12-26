@@ -14,7 +14,7 @@
       "category": "UI/UX Design and Wordpress",
       "thumb": "images/portfolio/4/2.jpg",
       "fullImage": "images/portfolio/full/2.jpg",
-      "url": "index.html#portfolio"
+      "url": "pages/detail-portfolio.html?project=obalay"
     },
     {
       "slug": "ivonna",
@@ -52,8 +52,8 @@
         "prevUrl": "pages/detail-portfolio.html?project=whee-company-profile",
         "prevTitle": "Previous: Whee Company Profile",
         "allUrl": "index.html#portfolio",
-        "nextUrl": "pages/detail-portfolio.html?project=whee-company-profile",
-        "nextTitle": "Next: Whee Company Profile"
+        "nextUrl": "pages/detail-portfolio.html?project=obalay",
+        "nextTitle": "Next: Obalay"
       },
       "hero": {
         "src": "images/portfolio/full/1.png",
@@ -299,8 +299,8 @@
       "pageTitle": "Whee — Company Profile & Product Landing Page",
       "pageSubtitle": "",
       "navigation": {
-        "prevUrl": "pages/detail-portfolio.html?project=whee-pos",
-        "prevTitle": "Previous: Whee Smart Dashboard & POS",
+        "prevUrl": "pages/detail-portfolio.html?project=obalay",
+        "prevTitle": "Previous: Obalay",
         "allUrl": "index.html#portfolio",
         "nextUrl": "pages/detail-portfolio.html?project=whee-pos",
         "nextTitle": "Next: Whee Smart Dashboard & POS"
@@ -462,6 +462,208 @@
           "alt": "Full-page design of the Whee Company Profile & Product Landing Page",
           "title": "Full Landing Page Design — Whee (PT Paus Skala Teknologi)",
           "caption": "Full-page design of the Whee Company Profile & Product Landing Page (PT Paus Skala Teknologi). Click image to view full resolution."
+        }
+      }
+    },
+    "obalay": {
+      "slug": "obalay",
+      "stageTheme": "warm",
+      "documentTitle": "Obalay — Epoxy Overlay Website & Interactive Quote Calculator | Tommy Bandang Portfolio",
+      "metaDescription": "UI/UX & Web Design case study for Obalay (Singapore): helping Singapore homeowners explore epoxy finishes and estimate renovation costs and timelines with confidence.",
+      "pageTitle": "Obalay — Epoxy Overlay Website & Interactive Quote Calculator",
+      "pageSubtitle": "",
+      "navigation": {
+        "prevUrl": "pages/detail-portfolio.html?project=whee-pos",
+        "prevTitle": "Previous: Whee Smart Dashboard & POS",
+        "allUrl": "index.html#portfolio",
+        "nextUrl": "pages/detail-portfolio.html?project=whee-company-profile",
+        "nextTitle": "Next: Whee Company Profile"
+      },
+      "hero": {
+        "src": "images/portfolio/obalay/obalay-hero.jpeg",
+        "lightboxSrc": "images/portfolio/obalay/obalay-hero.jpeg",
+        "alt": "Obalay — Epoxy Overlay Website & Interactive Quote Calculator Showcase",
+        "caption": "Obalay — Epoxy Overlay Website & Interactive Quote Calculator (Singapore)"
+      },
+      "projectInfo": {
+        "heading": "Project Info:",
+        "paragraphs": [
+          "Renovating a home often feels overwhelming &mdash; especially when pricing is unclear and technical terms get in the way. For <strong>Obalay</strong>, a Singapore-based epoxy floor and wall overlay specialist, I designed a warm, approachable website paired with an interactive quote calculator.",
+          "The goal was simple: help homeowners understand their options, picture the results, and check both estimated costs and working days before ever picking up the phone."
+        ],
+        "meta": [
+          {
+            "icon": "icon-user",
+            "label": "My Role:",
+            "value": "UI/UX Designer"
+          },
+          {
+            "icon": "icon-briefcase",
+            "label": "Client:",
+            "value": "Obalay (Singapore)"
+          },
+          {
+            "icon": "icon-lightbulb",
+            "label": "Scope:",
+            "value": "Information Architecture, UI/UX Design, Interactive Pricing Experience"
+          },
+          {
+            "icon": "icon-desktop",
+            "label": "Platform:",
+            "value": "Responsive Web (Company Profile & Interactive Calculator)",
+            "href": "#calculator-interface-reference"
+          }
+        ]
+      },
+      "outcomeImpact": {
+        "heading": "Outcome & Highlights:",
+        "lead": "Helping Singapore homeowners explore epoxy finishes, configure standard HDB or custom spaces, and estimate renovation costs and working days with complete transparency.",
+        "stats": [
+          {
+            "value": "4 Room Zones",
+            "focus": "Guided Room Selection",
+            "description": "Dedicated flows for Toilet, Kitchen & Service Yard, Living Room, and Outdoor Area."
+          },
+          {
+            "value": "2 Sizing Modes",
+            "focus": "Built for Singapore Homes",
+            "description": "Quick switch between Standard HDB dimensions and Custom square-footage input."
+          },
+          {
+            "value": "Real-Time",
+            "focus": "Cost & Timeline Clarity",
+            "description": "Instant updates on total price and estimated working days as users customize options."
+          },
+          {
+            "value": "23+ Years",
+            "focus": "Trust-First Storytelling",
+            "description": "Highlights 3,000+ completed spaces and 1,000+ client reviews right on the homepage."
+          }
+        ]
+      },
+      "caseStudy": {
+        "heading": "Case Study — Problem, Solution & Result:",
+        "lead": "From first-impression editorial storytelling to granular room configuration and live budget estimation, every touchpoint was crafted to remove anxiety from home renovation pricing.",
+        "items": [
+          {
+            "id": "obalay-trust-homepage",
+            "kicker": "01 • Editorial Storytelling & Credibility",
+            "title": "Building Trust Before Asking for a Quote",
+            "layout": "dual",
+            "equalColumns": true,
+            "tabLabels": {
+              "split": "Split View",
+              "left": "Hero & How It Works",
+              "leftIcon": "icon-line-monitor",
+              "right": "Track Record & FAQs",
+              "rightIcon": "icon-line-check-circle"
+            },
+            "problem": "Many homeowners are curious about epoxy overlays but hesitate because they have practical questions &mdash; like how long it lasts, whether it can go over existing tiles, and how easy it is to maintain.",
+            "solution": "I crafted an editorial, easy-to-read homepage that answers these questions upfront. It pairs Obalay&rsquo;s 23-year track record (3,000+ homes served and 1,000+ reviews) with real before-and-after galleries, helpful articles, and a clear FAQ section.",
+            "result": "Visitors feel informed and reassured from their very first scroll, making them far more comfortable moving forward to explore products and pricing.",
+            "webImage": {
+              "src": "images/portfolio/obalay/section-1-homepage-top.jpg",
+              "alt": "Obalay Editorial Homepage Hero and How It Works Section",
+              "title": "1. Editorial Homepage — Hero & How It Works",
+              "caption": "Editorial hero & architectural line-art process overview"
+            },
+            "mobileImage": {
+              "src": "images/portfolio/obalay/section-1-homepage-trust.jpg",
+              "alt": "Obalay Track Record Numbers, Educational Articles, and FAQs",
+              "title": "1. Editorial Homepage — 23-Year Track Record, Articles & FAQs",
+              "caption": "23-year track record (3,000+ homes, 1,000+ reviews), articles & upfront FAQs"
+            }
+          },
+          {
+            "id": "obalay-room-configuration",
+            "kicker": "02 • Guided Space Configuration",
+            "title": "Making Room & Size Configuration Effortless",
+            "layout": "dual",
+            "equalColumns": true,
+            "tabLabels": {
+              "split": "Split View",
+              "left": "Standard HDB",
+              "leftIcon": "icon-line-check-circle",
+              "right": "Custom Sq Ft",
+              "rightIcon": "icon-line-grid"
+            },
+            "problem": "Renovation quotes depend on many details &mdash; which room is being updated, whether it covers walls or floors, and whether the space follows a standard HDB layout or custom measurements.",
+            "solution": "I broke the process down into simple, visual steps: choose a room tab, pick the surface (<em>Wall, Floor,</em> or <em>Wall &amp; Floor</em>), and toggle between <em>Standard HDB</em> or <em>Custom sq ft</em>. Soft architectural sketches bring each room to life, while plain-language notes clearly explain details like the 12% surcharge for taller walls (2.4m&ndash;3.0m).",
+            "result": "Complex pricing rules feel light and intuitive, allowing everyday homeowners to configure their space in seconds without guesswork.",
+            "webImage": {
+              "src": "images/portfolio/obalay/section-2-standard-hdb.png",
+              "alt": "Obalay Calculator Standard HDB Configuration Mode",
+              "title": "2. Room & Size Configuration — Standard HDB Mode",
+              "caption": "One-click Standard HDB sizing with plain-language 2.4m–3.0m wall height toggle"
+            },
+            "mobileImage": {
+              "src": "images/portfolio/obalay/section-2-custom-sqft.png",
+              "alt": "Obalay Calculator Custom Square-Footage Mode",
+              "title": "2. Room & Size Configuration — Custom Sq Ft Mode",
+              "caption": "Custom square-footage input with transparent incremental area pricing notes"
+            }
+          },
+          {
+            "id": "obalay-finishes-pricing",
+            "kicker": "03 • Structured Pricing & Scope",
+            "title": "Transparent Finishes & Honest Add-On Pricing",
+            "layout": "wide",
+            "problem": "Traditional renovation pricelists are often hard to read and leave out essential prep work &mdash; like waterproofing, gradient fixes, or removing old fixtures &mdash; leading to unwelcome surprises later.",
+            "solution": "I organized Obalay&rsquo;s core finishes (<em>Epoxy Flake, Epoxy Pebble, Pebble Pro, Lastic, Lastic+</em>) into clean tables showing thickness, price, and duration side by side, followed by a clear checklist of optional add-ons.",
+            "result": "Homeowners can see exactly what goes into their renovation, compare finishes easily, and customize their scope with zero hidden costs.",
+            "image": {
+              "src": "images/portfolio/obalay/section-3-finishes-addons.png",
+              "alt": "Obalay Wall & Floor Finish Comparison Tables and Add-On Checklist",
+              "title": "3. Transparent Finishes & Honest Add-On Pricing",
+              "caption": "Side-by-side finish comparison (thickness, price, working days) paired with modular prep & add-on options"
+            }
+          },
+          {
+            "id": "obalay-sticky-running-total",
+            "kicker": "04 • Live Budget & Timeline Feedback",
+            "title": "Real-Time Running Total & Seamless Conversion",
+            "layout": "wide",
+            "problem": "While browsing multiple finishes and add-ons on a long page, it is easy for users to lose track of their total budget and how many days the work will take.",
+            "solution": "I added a clean sticky bar at the bottom of the screen that updates the running <em>Total Price &amp; Working days</em> in real time (for example, <em>$3500 &middot; 4 days</em>) right next to a bold <em>Get a quote</em> button.",
+            "result": "Users always know where they stand on both cost and timeline, turning casual browsers into well-informed, high-intent leads.",
+            "image": {
+              "src": "images/portfolio/obalay/section-4-sticky-total.png",
+              "alt": "Obalay Real-Time Sticky Total Price and Working Days Bar",
+              "title": "4. Real-Time Running Total & Seamless Conversion",
+              "caption": "Persistent bottom summary bar updating Total Price & Working days ($3500 · 4 days) alongside the primary Get a quote CTA"
+            }
+          }
+        ]
+      },
+      "keyTakeaways": {
+        "heading": "Key Takeaways:",
+        "items": [
+          {
+            "num": "01 / TRANSPARENCY",
+            "title": "Honesty Wins Trust",
+            "description": "Showing base finishes, prep work, and estimated working days upfront removes the stress and mystery from renovation pricing."
+          },
+          {
+            "num": "02 / LOCAL CONTEXT",
+            "title": "Design for Real Local Context",
+            "description": "Offering a one-click Standard HDB option alongside custom measurements makes the experience feel tailor-made for Singapore homeowners."
+          },
+          {
+            "num": "03 / WARMTH & UTILITY",
+            "title": "Warmth Balances Utility",
+            "description": "Combining hand-drawn architectural sketches and a calm, neutral palette with structured pricing tables turns a technical calculator into an inviting experience."
+          }
+        ]
+      },
+      "visualReference": {
+        "id": "calculator-interface-reference",
+        "heading": "Calculator Interface Reference:",
+        "lead": "Interactive Quote Calculator view for Kitchen & Service Yard, featuring architectural line-art, product comparison, modular add-ons, and a live sticky summary bar.",
+        "image": {
+          "src": "images/portfolio/obalay/calculator-kitchen-full.png",
+          "alt": "Interactive Quote Calculator view for Kitchen & Service Yard",
+          "title": "Obalay Interactive Quote Calculator — Kitchen & Service Yard",
+          "caption": "Interactive Quote Calculator view for Kitchen & Service Yard, featuring architectural line-art, product comparison, modular add-ons, and a live sticky summary bar."
         }
       }
     }

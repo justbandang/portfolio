@@ -168,6 +168,13 @@
 			var mob = item.mobileImage || {};
 			var webSrc = resolvePath(web.src);
 			var mobSrc = resolvePath(mob.src);
+			var tabs = item.tabLabels || {};
+			var splitLabel = tabs.split || 'Split View';
+			var leftLabel = tabs.left || 'Web';
+			var rightLabel = tabs.right || 'Mobile';
+			var leftIcon = tabs.leftIcon || 'icon-line-monitor';
+			var rightIcon = tabs.rightIcon || 'icon-line-smartphone';
+			var dualClass = 'pf-dual-screens' + (item.equalColumns ? ' pf-dual-equal' : '');
 			return (
 				'<article class="pf-feature-item" id="' + itemId + '">' +
 					'<div class="pf-feature-head">' +
@@ -175,15 +182,15 @@
 							'<span class="pf-feature-kicker">' + item.kicker + '</span>' +
 							'<h4 class="pf-feature-title">' + item.title + '</h4>' +
 						'</div>' +
-						'<div class="pf-view-tabs" role="tablist" aria-label="' + escapeAttr(item.title) + ' Platform View">' +
-							'<button type="button" class="pf-view-btn is-active" data-target="' + dualId + '" data-view="both"><i class="icon-line-layers"></i> Split View</button>' +
-							'<button type="button" class="pf-view-btn" data-target="' + dualId + '" data-view="web"><i class="icon-line-monitor"></i> Web</button>' +
-							'<button type="button" class="pf-view-btn" data-target="' + dualId + '" data-view="mobile"><i class="icon-line-smartphone"></i> Mobile</button>' +
+						'<div class="pf-view-tabs" role="tablist" aria-label="' + escapeAttr(item.title) + ' View Switcher">' +
+							'<button type="button" class="pf-view-btn is-active" data-target="' + dualId + '" data-view="both"><i class="icon-line-layers"></i> ' + splitLabel + '</button>' +
+							'<button type="button" class="pf-view-btn" data-target="' + dualId + '" data-view="web"><i class="' + escapeAttr(leftIcon) + '"></i> ' + leftLabel + '</button>' +
+							'<button type="button" class="pf-view-btn" data-target="' + dualId + '" data-view="mobile"><i class="' + escapeAttr(rightIcon) + '"></i> ' + rightLabel + '</button>' +
 						'</div>' +
 					'</div>' +
 					renderPsrGrid(item) +
 					'<div class="pf-screen-stage" data-lightbox="gallery">' +
-						'<div class="pf-dual-screens" id="' + dualId + '" data-active-view="both">' +
+						'<div class="' + dualClass + '" id="' + dualId + '" data-active-view="both">' +
 							'<figure class="pf-screen-figure pf-screen-web">' +
 								'<a href="' + escapeAttr(webSrc) + '" data-lightbox="gallery-item" title="' + escapeAttr(web.title || item.title) + '">' +
 									'<img src="' + escapeAttr(webSrc) + '" alt="' + escapeAttr(web.alt || item.title) + '">' +
@@ -324,7 +331,7 @@
 							'<span class="pf-browser-title">' + (img.title || 'Full Landing Page Preview') + '</span>' +
 						'</div>' +
 						'<a href="' + escapeAttr(refSrc) + '" data-lightbox="image" title="' + escapeAttr(img.title || '') + '">' +
-							'<img src="' + escapeAttr(refSrc) + '" alt="' + escapeAttr(img.alt || '') + '" loading="lazy">' +
+							'<img src="' + escapeAttr(refSrc) + '" alt="' + escapeAttr(img.alt || '') + '">' +
 						'</a>' +
 					'</div>' +
 					(img.caption ? '<div class="pf-screen-caption mt-3">' + img.caption + '</div>' : '') +
@@ -463,6 +470,7 @@
 				}
 
 				updateHeaderAndNav(project);
+				root.classList.toggle('pf-theme-warm', project.stageTheme === 'warm');
 
 				var hasVisualRef = Boolean(project.visualReference && project.visualReference.image);
 				var divider = '<div class="divider divider-center"><i class="icon-circle"></i></div>';
