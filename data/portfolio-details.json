@@ -6,7 +6,7 @@
       "category": "UI/UX Design for Website and Apps",
       "thumb": "images/portfolio/4/wheePOS.png",
       "fullImage": "images/portfolio/full/1.png",
-      "url": "portfolio-whee-pos.html"
+      "url": "pages/detail-portfolio.html?project=whee-pos"
     },
     {
       "slug": "obalay",
@@ -30,7 +30,7 @@
       "category": "UI/UX Design and UX Engineer for Website",
       "thumb": "images/portfolio/4/4.jpg",
       "fullImage": "images/portfolio/full/4.jpg",
-      "url": "portfolio-whee-company-profile.html"
+      "url": "pages/detail-portfolio.html?project=whee-company-profile"
     },
     {
       "slug": "istyle",
@@ -45,13 +45,14 @@
     "whee-pos": {
       "slug": "whee-pos",
       "documentTitle": "Whee Smart Dashboard & POS | Tommy Bandang Portfolio",
+      "metaDescription": "Case study of Whee Smart Dashboard & POS: building a modern Point-of-Sale and real-time analytics system from scratch for 18,000+ Indonesian MSMEs.",
       "pageTitle": "Whee Smart Dashboard & POS",
       "pageSubtitle": "",
       "navigation": {
-        "prevUrl": "portfolio-whee-company-profile.html",
+        "prevUrl": "pages/detail-portfolio.html?project=whee-company-profile",
         "prevTitle": "Previous: Whee Company Profile",
         "allUrl": "index.html#portfolio",
-        "nextUrl": "portfolio-whee-company-profile.html",
+        "nextUrl": "pages/detail-portfolio.html?project=whee-company-profile",
         "nextTitle": "Next: Whee Company Profile"
       },
       "hero": {
@@ -294,13 +295,14 @@
     "whee-company-profile": {
       "slug": "whee-company-profile",
       "documentTitle": "Whee — Company Profile & Product Landing Page | Tommy Bandang Portfolio",
+      "metaDescription": "UI/UX & Web Design case study for Whee (PT Paus Skala Teknologi): official company profile and acquisition landing page introducing wheePOS to 15,000+ Indonesian MSMEs.",
       "pageTitle": "Whee — Company Profile & Product Landing Page",
       "pageSubtitle": "",
       "navigation": {
-        "prevUrl": "portfolio-whee-pos.html",
+        "prevUrl": "pages/detail-portfolio.html?project=whee-pos",
         "prevTitle": "Previous: Whee Smart Dashboard & POS",
         "allUrl": "index.html#portfolio",
-        "nextUrl": "portfolio-whee-pos.html",
+        "nextUrl": "pages/detail-portfolio.html?project=whee-pos",
         "nextTitle": "Next: Whee Smart Dashboard & POS"
       },
       "hero": {

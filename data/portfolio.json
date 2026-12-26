@@ -1,6 +1,6 @@
 [
     {
-        "portfolioSingleLink": "portfolio-whee-pos.html",
+        "portfolioSingleLink": "pages/detail-portfolio.html?project=whee-pos",
         "imageSrc": "images/portfolio/4/wheePOS.png",
         "imageAlt": "Whee Smart Dashboard & POS",
         "fullImageLink": "images/portfolio/full/1.png",
@@ -9,7 +9,7 @@
         "categoryLink": "#"
     },
     {
-        "portfolioSingleLink": "portfolio-single.html",
+        "portfolioSingleLink": "pages/detail-portfolio.html?project=obalay",
         "imageSrc": "images/portfolio/4/2.jpg",
         "imageAlt": "Obalay",
         "fullImageLink": "images/portfolio/full/2.jpg",
@@ -18,7 +18,7 @@
         "categoryLink": "#"
     },
     {
-        "portfolioSingleLink": "portfolio-single-video.html",
+        "portfolioSingleLink": "pages/detail-portfolio.html?project=ivonna",
         "imageSrc": "images/portfolio/4/3.jpg",
         "imageAlt": "Ivonna",
         "fullImageLink": "images/portfolio/full/3.jpg",
@@ -27,7 +27,7 @@
         "categoryLink": "#"
     },
     {
-        "portfolioSingleLink": "portfolio-whee-company-profile.html",
+        "portfolioSingleLink": "pages/detail-portfolio.html?project=whee-company-profile",
         "imageSrc": "images/portfolio/4/4.jpg",
         "imageAlt": "Whee Company Profile",
         "fullImageLink": "images/portfolio/full/4.jpg",

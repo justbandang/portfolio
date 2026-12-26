@@ -1,10 +1,12 @@
 /**
  * JSON-Driven Portfolio Detail Renderer
- * Loads project content from data/portfolio-details.json and renders
- * the Canvas portfolio-single layout + Case Study sections + Related Projects.
+ * Renders any project in data/portfolio-details.json into pages/detail-portfolio.html
+ * using the ?project=<slug> query parameter.
  */
 (function () {
 	'use strict';
+
+	var basePath = document.body.getAttribute('data-base-path') || '';
 
 	function escapeAttr(str) {
 		return String(str || '')
@@ -12,6 +14,19 @@
 			.replace(/"/g, '&quot;')
 			.replace(/</g, '&lt;')
 			.replace(/>/g, '&gt;');
+	}
+
+	function resolvePath(url) {
+		if (!url) return '';
+		var s = String(url);
+		if (
+			s.charAt(0) === '#' ||
+			s.charAt(0) === '/' ||
+			/^(https?:|mailto:|tel:|data:)/i.test(s)
+		) {
+			return s;
+		}
+		return basePath + s;
 	}
 
 	function resolveProjectSlug() {
@@ -29,7 +44,7 @@
 		var metaHtml = (info.meta || [])
 			.map(function (m) {
 				var valHtml = m.href
-					? '<a href="' + escapeAttr(m.href) + '">' + m.value + '</a>'
+					? '<a href="' + escapeAttr(resolvePath(m.href)) + '">' + m.value + '</a>'
 					: m.value;
 				return (
 					'<li><span><i class="' + escapeAttr(m.icon) + '"></i>' +
@@ -39,13 +54,15 @@
 			.join('');
 
 		var mailSubject = encodeURIComponent(project.pageTitle || 'Portfolio Case Study');
+		var heroSrc = resolvePath(hero.src);
+		var heroLightbox = resolvePath(hero.lightboxSrc || hero.src);
 
 		return (
 			'<div class="row">' +
 				'<div class="col-lg-8 portfolio-single-image">' +
 					'<div class="pf-hero-media">' +
-						'<a href="' + escapeAttr(hero.lightboxSrc || hero.src) + '" data-lightbox="image" title="' + escapeAttr(hero.caption || project.pageTitle) + '" id="hero-main-lightbox">' +
-							'<img src="' + escapeAttr(hero.src) + '" alt="' + escapeAttr(hero.alt || project.pageTitle) + '">' +
+						'<a href="' + escapeAttr(heroLightbox) + '" data-lightbox="image" title="' + escapeAttr(hero.caption || project.pageTitle) + '" id="hero-main-lightbox">' +
+							'<img src="' + escapeAttr(heroSrc) + '" alt="' + escapeAttr(hero.alt || project.pageTitle) + '">' +
 							'<span class="pf-zoom-badge"><i class="icon-line-zoom-in"></i> Click to enlarge</span>' +
 						'</a>' +
 					'</div>' +
@@ -149,6 +166,8 @@
 		if (layout === 'dual') {
 			var web = item.webImage || {};
 			var mob = item.mobileImage || {};
+			var webSrc = resolvePath(web.src);
+			var mobSrc = resolvePath(mob.src);
 			return (
 				'<article class="pf-feature-item" id="' + itemId + '">' +
 					'<div class="pf-feature-head">' +
@@ -166,14 +185,14 @@
 					'<div class="pf-screen-stage" data-lightbox="gallery">' +
 						'<div class="pf-dual-screens" id="' + dualId + '" data-active-view="both">' +
 							'<figure class="pf-screen-figure pf-screen-web">' +
-								'<a href="' + escapeAttr(web.src) + '" data-lightbox="gallery-item" title="' + escapeAttr(web.title || item.title) + '">' +
-									'<img src="' + escapeAttr(web.src) + '" alt="' + escapeAttr(web.alt || item.title) + '" loading="lazy">' +
+								'<a href="' + escapeAttr(webSrc) + '" data-lightbox="gallery-item" title="' + escapeAttr(web.title || item.title) + '">' +
+									'<img src="' + escapeAttr(webSrc) + '" alt="' + escapeAttr(web.alt || item.title) + '">' +
 								'</a>' +
 								(web.caption ? '<figcaption class="pf-screen-caption">' + web.caption + '</figcaption>' : '') +
 							'</figure>' +
 							'<figure class="pf-screen-figure pf-screen-mobile">' +
-								'<a href="' + escapeAttr(mob.src) + '" data-lightbox="gallery-item" title="' + escapeAttr(mob.title || item.title) + '">' +
-									'<img src="' + escapeAttr(mob.src) + '" alt="' + escapeAttr(mob.alt || item.title) + '" loading="lazy">' +
+								'<a href="' + escapeAttr(mobSrc) + '" data-lightbox="gallery-item" title="' + escapeAttr(mob.title || item.title) + '">' +
+									'<img src="' + escapeAttr(mobSrc) + '" alt="' + escapeAttr(mob.alt || item.title) + '">' +
 								'</a>' +
 								(mob.caption ? '<figcaption class="pf-screen-caption">' + mob.caption + '</figcaption>' : '') +
 							'</figure>' +
@@ -185,6 +204,7 @@
 
 		if (layout === 'split') {
 			var img = item.image || {};
+			var splitSrc = resolvePath(img.src);
 			return (
 				'<article class="pf-feature-item" id="' + itemId + '">' +
 					'<div class="pf-feature-head">' +
@@ -210,8 +230,8 @@
 							'</div>' +
 						'</div>' +
 						'<div class="pf-mobile-stage">' +
-							'<a href="' + escapeAttr(img.src) + '" data-lightbox="image" title="' + escapeAttr(img.title || item.title) + '">' +
-								'<img src="' + escapeAttr(img.src) + '" alt="' + escapeAttr(img.alt || item.title) + '" loading="lazy">' +
+							'<a href="' + escapeAttr(splitSrc) + '" data-lightbox="image" title="' + escapeAttr(img.title || item.title) + '">' +
+								'<img src="' + escapeAttr(splitSrc) + '" alt="' + escapeAttr(img.alt || item.title) + '">' +
 							'</a>' +
 							(img.caption ? '<div class="pf-screen-caption">' + img.caption + '</div>' : '') +
 						'</div>' +
@@ -220,8 +240,8 @@
 			);
 		}
 
-		// Default: 'wide' layout (3-column PSR + full-width web/section frame)
 		var wideImg = item.image || {};
+		var wideSrc = resolvePath(wideImg.src);
 		return (
 			'<article class="pf-feature-item" id="' + itemId + '">' +
 				'<div class="pf-feature-head">' +
@@ -231,10 +251,10 @@
 					'</div>' +
 				'</div>' +
 				renderPsrGrid(item) +
-				(wideImg.src
+				(wideSrc
 					? '<div class="pf-wide-stage">' +
-						'<a href="' + escapeAttr(wideImg.src) + '" data-lightbox="image" title="' + escapeAttr(wideImg.title || item.title) + '">' +
-							'<img src="' + escapeAttr(wideImg.src) + '" alt="' + escapeAttr(wideImg.alt || item.title) + '" loading="lazy">' +
+						'<a href="' + escapeAttr(wideSrc) + '" data-lightbox="image" title="' + escapeAttr(wideImg.title || item.title) + '">' +
+							'<img src="' + escapeAttr(wideSrc) + '" alt="' + escapeAttr(wideImg.alt || item.title) + '">' +
 						'</a>' +
 						(wideImg.caption ? '<div class="pf-screen-caption">' + wideImg.caption + '</div>' : '') +
 					'</div>'
@@ -286,6 +306,7 @@
 	function renderVisualReference(ref) {
 		if (!ref || !ref.image || !ref.image.src) return '';
 		var img = ref.image;
+		var refSrc = resolvePath(img.src);
 		var leadHtml = ref.lead ? '<p class="pf-section-lead">' + ref.lead + '</p>' : '';
 
 		return (
@@ -302,8 +323,8 @@
 							'<span class="pf-browser-dot"></span>' +
 							'<span class="pf-browser-title">' + (img.title || 'Full Landing Page Preview') + '</span>' +
 						'</div>' +
-						'<a href="' + escapeAttr(img.src) + '" data-lightbox="image" title="' + escapeAttr(img.title || '') + '">' +
-							'<img src="' + escapeAttr(img.src) + '" alt="' + escapeAttr(img.alt || '') + '" loading="lazy">' +
+						'<a href="' + escapeAttr(refSrc) + '" data-lightbox="image" title="' + escapeAttr(img.title || '') + '">' +
+							'<img src="' + escapeAttr(refSrc) + '" alt="' + escapeAttr(img.alt || '') + '" loading="lazy">' +
 						'</a>' +
 					'</div>' +
 					(img.caption ? '<div class="pf-screen-caption mt-3">' + img.caption + '</div>' : '') +
@@ -320,23 +341,26 @@
 
 		var cardsHtml = items
 			.map(function (item) {
+				var itemUrl = resolvePath(item.url);
+				var thumbUrl = resolvePath(item.thumb);
+				var fullImgUrl = resolvePath(item.fullImage);
 				return (
 					'<div class="oc-item">' +
 						'<div class="portfolio-item">' +
 							'<div class="portfolio-image">' +
-								'<a href="' + escapeAttr(item.url) + '">' +
-									'<img src="' + escapeAttr(item.thumb) + '" alt="' + escapeAttr(item.title) + '">' +
+								'<a href="' + escapeAttr(itemUrl) + '">' +
+									'<img src="' + escapeAttr(thumbUrl) + '" alt="' + escapeAttr(item.title) + '">' +
 								'</a>' +
 								'<div class="bg-overlay">' +
 									'<div class="bg-overlay-content dark" data-hover-animate="fadeIn" data-hover-speed="350">' +
-										'<a href="' + escapeAttr(item.fullImage) + '" class="overlay-trigger-icon bg-light text-dark" data-hover-animate="fadeInDownSmall" data-hover-animate-out="fadeOutUpSmall" data-hover-speed="350" data-lightbox="image" title="' + escapeAttr(item.title) + '"><i class="icon-line-plus"></i></a>' +
-										'<a href="' + escapeAttr(item.url) + '" class="overlay-trigger-icon bg-light text-dark" data-hover-animate="fadeInDownSmall" data-hover-animate-out="fadeOutUpSmall" data-hover-speed="350"><i class="icon-line-ellipsis"></i></a>' +
+										'<a href="' + escapeAttr(fullImgUrl) + '" class="overlay-trigger-icon bg-light text-dark" data-hover-animate="fadeInDownSmall" data-hover-animate-out="fadeOutUpSmall" data-hover-speed="350" data-lightbox="image" title="' + escapeAttr(item.title) + '"><i class="icon-line-plus"></i></a>' +
+										'<a href="' + escapeAttr(itemUrl) + '" class="overlay-trigger-icon bg-light text-dark" data-hover-animate="fadeInDownSmall" data-hover-animate-out="fadeOutUpSmall" data-hover-speed="350"><i class="icon-line-ellipsis"></i></a>' +
 									'</div>' +
 									'<div class="bg-overlay-bg dark" data-hover-animate="fadeIn" data-hover-speed="350"></div>' +
 								'</div>' +
 							'</div>' +
 							'<div class="portfolio-desc">' +
-								'<h3><a href="' + escapeAttr(item.url) + '">' + item.title + '</a></h3>' +
+								'<h3><a href="' + escapeAttr(itemUrl) + '">' + item.title + '</a></h3>' +
 								'<span>' + item.category + '</span>' +
 							'</div>' +
 						'</div>' +
@@ -389,25 +413,34 @@
 	function updateHeaderAndNav(project) {
 		if (project.documentTitle) {
 			document.title = project.documentTitle;
+			var ogTitle = document.querySelector('meta[property="og:title"]');
+			if (ogTitle) ogTitle.setAttribute('content', project.documentTitle);
+		}
+		if (project.metaDescription) {
+			var metaDesc = document.querySelector('meta[name="description"]');
+			if (metaDesc) metaDesc.setAttribute('content', project.metaDescription);
+			var ogDesc = document.querySelector('meta[property="og:description"]');
+			if (ogDesc) ogDesc.setAttribute('content', project.metaDescription);
 		}
 		var titleEl = document.getElementById('pf-page-title');
 		if (titleEl && project.pageTitle) {
 			titleEl.textContent = project.pageTitle;
 		}
+
 		var nav = project.navigation || {};
 		var prevEl = document.getElementById('nav-prev-project');
 		var allEl = document.getElementById('nav-all-projects');
 		var nextEl = document.getElementById('nav-next-project');
 
 		if (prevEl && nav.prevUrl) {
-			prevEl.setAttribute('href', nav.prevUrl);
+			prevEl.setAttribute('href', resolvePath(nav.prevUrl));
 			if (nav.prevTitle) prevEl.setAttribute('title', nav.prevTitle);
 		}
 		if (allEl && nav.allUrl) {
-			allEl.setAttribute('href', nav.allUrl);
+			allEl.setAttribute('href', resolvePath(nav.allUrl));
 		}
 		if (nextEl && nav.nextUrl) {
-			nextEl.setAttribute('href', nav.nextUrl);
+			nextEl.setAttribute('href', resolvePath(nav.nextUrl));
 			if (nav.nextTitle) nextEl.setAttribute('title', nav.nextTitle);
 		}
 	}
@@ -417,7 +450,7 @@
 		if (!root) return;
 
 		var slug = resolveProjectSlug();
-		fetch('data/portfolio-details.json')
+		fetch(resolvePath('data/portfolio-details.json'))
 			.then(function (res) {
 				if (!res.ok) throw new Error('Failed to load portfolio-details.json');
 				return res.json();
